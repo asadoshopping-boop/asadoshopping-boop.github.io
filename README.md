@@ -1,4 +1,4 @@
-# asadobbq.github.io
+# asadoshopping-boop.github.io
 
 Developer website for Asado Studio.
 
@@ -8,7 +8,7 @@ Hosts:
 
 ## Live URL
 
-https://asadobbq.github.io
+https://asadoshopping-boop.github.io
 
 ## Apps
 
